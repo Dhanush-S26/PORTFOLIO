@@ -220,7 +220,7 @@ header a:hover{
 .project{
     margin: 20px;
     width: 400px;
-    height: 570px;
+    height: 700px;
     text-align: center;
     background-color: rgb(224, 224, 224);
     border: 1px solid rgb(191, 190, 190);
@@ -366,7 +366,7 @@ footer i{
     .project{
         margin: 10px;
         width: 300px;
-        height: 530px;
+        height: 700px;
     }
     .project:hover{
         box-shadow: 0px 5px 10px black;

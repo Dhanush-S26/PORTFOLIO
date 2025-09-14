@@ -179,6 +179,12 @@ header a:hover{
     90%{
         transform: translateX(-1800%);
     }
+    95%{
+        transform: translateX(-1900%);
+    }
+    99%{
+        transform: translateX(-2000%);
+    }
     100%{
         transform: translateX(0px);
     }
@@ -205,7 +211,114 @@ header a:hover{
     animation: pro2img 80s infinite;
 }
 @keyframes pro2img {
-    0%{
+     0%{
+        transform: translateX(0px);
+    }
+    5%{
+        transform: translateX(-100%);
+    }
+    10%{
+        transform: translateX(-200%);
+    }
+    15%{
+        transform: translateX(-300%);
+    }
+    20%{
+        transform: translateX(-400%);
+    }
+    25%{
+        transform: translateX(-500%);
+    }
+    30%{
+        transform: translateX(-600%);
+    }
+    35%{
+        transform: translateX(-700%);
+    }
+    40%{
+        transform: translateX(-800%);
+    }
+    45%{
+        transform: translateX(-900%);
+    }
+    50%{
+        transform: translateX(-1000%);
+    }
+    53%{
+        transform: translateX(-1100%);
+    }
+    56%{
+        transform: translateX(-1200%);
+    }
+    59%{
+        transform: translateX(-1300%);
+    }
+    62%{
+        transform: translateX(-1400%);
+    }
+    65%{
+        transform: translateX(-1500%);
+    }
+    68%{
+        transform: translateX(-1600%);
+    }
+    71%{
+        transform: translateX(-1700%);
+    }
+    74%{
+        transform: translateX(-1800%);
+    }
+    77%{
+        transform: translateX(-1900%);
+    }
+    80%{
+        transform: translateX(-2000%);
+    }
+    83%{
+        transform: translateX(-2100%);
+    }
+    86%{
+        transform: translateX(-2200%);
+    }
+    89%{
+        transform: translateX(-2300%);
+    }
+    92%{
+        transform: translateX(-2400%);
+    }
+    95%{
+        transform: translateX(-2500%);
+    }
+    99%{
+        transform: translateX(-2600%);
+    }
+    100%{
+        transform: translateX(0px);
+    }
+}
+
+/* Project3 Section */
+#project3about h1{
+    padding-top: 90px;
+    text-align: center;
+    font-weight: bolder;
+}
+#project3about{
+    padding-bottom: 90px;
+}
+.project3{
+    width: 60%;
+    margin: 10px 20%;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0px 5px 10px black;
+}
+.project3 img{
+    width: 100%;
+    animation: pro3img 60s infinite;
+}
+@keyframes pro3img {
+         0%{
         transform: translateX(0px);
     }
     5%{
@@ -264,56 +377,53 @@ header a:hover{
     }
 }
 
-/* Project3 Section */
-#project3about h1{
+/* Project4 Section */
+#project4about h1{
     padding-top: 90px;
     text-align: center;
     font-weight: bolder;
 }
-#project3about{
+#project4about{
     padding-bottom: 90px;
 }
-.project3{
+.project4{
     width: 60%;
     margin: 10px 20%;
     display: flex;
     overflow: hidden;
     box-shadow: 0px 5px 10px black;
 }
-.project3 img{
+.project4 img{
     width: 100%;
     animation: pro3img 60s infinite;
 }
-@keyframes pro3img {
+@keyframes pro3img{
     0%{
         transform: translateX(0px);
     }
-    10%{
+    12%{
         transform: translateX(-100%);
     }
-    20%{
+    24%{
         transform: translateX(-200%);
     }
-    30%{
+    36%{
         transform: translateX(-300%);
     }
-    40%{
+    48%{
         transform: translateX(-400%);
-    }
-    50%{
-        transform: translateX(-500%);
     }
     60%{
-        transform: translateX(-400%);
+        transform: translateX(-500%);
     }
-    70%{
-        transform: translateX(-300%);
+    72%{
+        transform: translateX(-600%);
     }
-    80%{
-        transform: translateX(-200%);
+    84%{
+        transform: translateX(-700%);
     }
-    90%{
-        transform: translateX(-100%);
+    96%{
+        transform: translateX(-800%);
     }
     100%{
         transform: translateX(0px);
@@ -349,6 +459,12 @@ header a:hover{
         width: 80%;
         margin: 10px 10%;
     }
+
+    /* Project4 Section */
+    .project4{
+        width: 80%;
+        margin: 10px 10%;
+    }
     
 }
 
@@ -369,6 +485,12 @@ header a:hover{
 
     /* Project3 Section */
     .project3{
+        width: 90%;
+        margin: 10px 5%;
+    }
+
+    /* Project4 Section */
+    .project4{
         width: 90%;
         margin: 10px 5%;
     }
